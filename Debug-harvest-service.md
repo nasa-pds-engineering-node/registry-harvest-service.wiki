@@ -4,9 +4,11 @@ How to debug scalable harvest by using docker compose to deploy the required com
 
 Set hosts (/etc/hosts)  as:
 
-`127.0.0.1       localhost`
-`127.0.0.1       elasticsearch`
-`127.0.0.1       rabbit-mq`
+```txt
+127.0.0.1       localhost
+127.0.0.1       elasticsearch
+127.0.0.1       rabbit-mq
+```
 
 # Data directory configuration in docker containers
 
